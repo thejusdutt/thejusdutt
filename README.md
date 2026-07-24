@@ -21,7 +21,7 @@ I build software that runs where the user is — **on the device, not in someone
 
 ## Day job
 
-Backend engineer in Bengaluru, India — Go microservices for flight search at scale (caching, connectors, AWS serverless).
+Backend engineer — Go microservices at scale (caching, connectors, AWS serverless).
 
 ## Stack
 
